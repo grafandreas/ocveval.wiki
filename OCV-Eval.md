@@ -16,6 +16,8 @@ The main views are the editor, that allows you to write OpenCV based code and th
 
 On execution (no compilation required), the result view shows the results of the step of the execution. Note that there is no additional code required to show the results. Everything is automatically inferred by the tool.
 
+![](images/rcp-pipeline.png)
+
 ## Status
 
 This is the initial commit, comment on how to compile / install are not provided yet (OpenCV .dll and jar is not included in this repo).

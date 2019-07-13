@@ -12,6 +12,8 @@ OCVEval is an RCP application that supports editing / execution and visualizatio
 
 The main views are the editor, that allows you to write OpenCV based code and the View, that shows the results of the pipeline.
 
+![](images/rcp-overview.png)
+
 On execution (no compilation required), the result view shows the results of the step of the execution. Note that there is no additional code required to show the results. Everything is automatically inferred by the tool.
 
 ## Status

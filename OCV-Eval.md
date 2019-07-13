@@ -18,6 +18,9 @@ On execution (no compilation required), the result view shows the results of the
 
 ![](images/rcp-pipeline.png)
 
+Full content assist is provided when editing
+
+![](images/rcp-contentassist.png)
 ## Status
 
 This is the initial commit, comment on how to compile / install are not provided yet (OpenCV .dll and jar is not included in this repo).
